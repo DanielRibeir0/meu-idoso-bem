@@ -31,8 +31,3 @@ gcc -std=c11 -Wall -Wextra main.c -o meu_idoso_bem
 4. Entre como cuidador e registre a execução da tarefa.
 5. Volte ao perfil de responsável para conferir o registro nos indicadores.
 
-## Conceitos de C praticados
-
-O código usa estruturas (`struct`) e vetores para organizar os cadastros, funções para separar os menus e as validações, e uma matriz para contar as tarefas realizadas por dia e período.
-
-O programa grava os cadastros e tarefas em `meu_idoso_bem.txt` na pasta de execução. O arquivo fica fora do repositório. Como os dados e as senhas são gravados em texto simples, use somente dados fictícios na demonstração.
